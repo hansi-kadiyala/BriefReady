@@ -28,7 +28,10 @@ app = FastAPI(title="BriefReady API")
 # Allow requests from the React frontend
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=[
+    "http://localhost:5173",
+    "https://brief-ready-rcu7b5dtt-mohith-ac31.vercel.app",
+],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
